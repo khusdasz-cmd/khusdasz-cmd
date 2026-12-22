@@ -8,6 +8,8 @@
 
 微调 Qwen3-0.6B，对比人工文本误报与 AI 文本召回的取舍。用 GEPA 搜索改写策略，再通过跨模型对照与语义复核筛选候选。报告包含分类器验证、四种模型的策略对照和 11 版提示词复评，仅展示汇总结果。
 
+[在 Hugging Face 查看图表与完整报告](https://huggingface.co/spaces/kuibvc/text-evaluation-lab)
+
 ### 开源项目
 
 | 项目 | 能做什么 | 从哪里看起 |
