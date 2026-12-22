@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="408" viewBox="0 0 1040 408" font-family="Arial, Microsoft YaHei, sans-serif" fill="#eef4fa">
+<rect width="1040" height="408" rx="20" fill="#101e31"/>
+<path stroke="#3d5067" d="M442 38V370"/>
+<g font-size="14" letter-spacing="2" fill="#90acc8"><text x="38" y="44">01   /   CLASSIFICATION</text><text x="480" y="44">02   /   PROMPT TRANSFER</text></g>
+<g font-weight="bold" font-size="25"><text x="38" y="87">人工文本误报率</text><text x="480" y="87">更换策略后的内部均分变化</text></g>
+<g font-size="16" fill="#bbccdc"><text x="38" y="120">同一批 2,164 条验证文本</text><text x="480" y="120">向左表示风险分下降，向右表示上升</text></g>
+<g font-size="18"><text x="38" y="172">BERT</text><text x="391" y="172" text-anchor="end">2.50%</text><text x="38" y="252">Qwen3-0.6B</text><text x="391" y="252" text-anchor="end">0.83%</text></g>
+<rect x="38" y="187" rx="5" width="350" height="15" fill="#829ebc"/><rect x="38" y="267" rx="5" width="116.2" height="15" fill="#6ee1c6"/>
+<path stroke="#829ebc" d="M873 147V313"/><g font-size="17"><text x="480" y="171">豆包</text><rect x="800.473" y="158" width="72.527" height="14" rx="2" fill="#6ee1c6"/><text x="991" y="171" text-anchor="end">-0.7970</text></g><g font-size="17"><text x="480" y="213">Gemini</text><rect x="866.0567" y="200" width="6.943" height="14" rx="2" fill="#6ee1c6"/><text x="991" y="213" text-anchor="end">-0.0763</text></g><g font-size="17"><text x="480" y="255">GPT</text><rect x="873" y="242" width="5.0687" height="14" rx="2" fill="#ffbb7e"/><text x="991" y="255" text-anchor="end">+0.0557</text></g><g font-size="17"><text x="480" y="297">DeepSeek Flash</text><rect x="639.8125" y="284" width="233.1875" height="14" rx="2" fill="#6ee1c6"/><text x="991" y="297" text-anchor="end">-2.5625</text></g><g font-size="16" fill="#bbccdc"><text x="38" y="359">AI 文本召回率从 98.84% 降至 97.84%</text><text x="480" y="359">35 段开发文本 · 2 套策略 · 4 种模型</text></g></svg>
